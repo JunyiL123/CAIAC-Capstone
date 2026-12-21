@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env*
+*.parquet
+*.jsonl
+*.jsonl.gz
+*.partial
+*.tmp
+collusionbench/swarm-source/
+collusionbench/swarm-replay/
+collusionbench/swarm-rank-holdout-v3/

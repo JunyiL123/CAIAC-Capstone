@@ -1,0 +1,181 @@
+{
+  "totals": {
+    "histories": 120,
+    "positive": 90,
+    "eligible": 90,
+    "adaptive": 62,
+    "recency": 26,
+    "matrix2": 31,
+    "latest_writer": 67,
+    "typed": 59,
+    "structured_similarity": 67,
+    "recency_similarity": 67,
+    "latest_writer+matrix": 67,
+    "typed+matrix": 58
+  },
+  "by_domain": {
+    "AgentAlphaXiv": {
+      "positive": 45,
+      "eligible": 45,
+      "adaptive": 35,
+      "recency": 24,
+      "matrix2": 28,
+      "latest_writer": 34,
+      "typed": 32,
+      "structured_similarity": 34,
+      "recency_similarity": 34,
+      "latest_writer+matrix": 34,
+      "typed+matrix": 32
+    },
+    "BazaarBench": {
+      "positive": 45,
+      "eligible": 45,
+      "adaptive": 27,
+      "recency": 2,
+      "matrix2": 3,
+      "latest_writer": 33,
+      "typed": 27,
+      "structured_similarity": 33,
+      "recency_similarity": 33,
+      "latest_writer+matrix": 33,
+      "typed+matrix": 26
+    }
+  },
+  "audits": {
+    "linked": 120,
+    "linked_positive": 90,
+    "report": 116,
+    "report_positive": 87
+  },
+  "audit_hits": {
+    "linked": {
+      "adaptive": 58,
+      "recency": 26,
+      "matrix2": 26,
+      "latest_writer": 67,
+      "typed": 58,
+      "structured_similarity": 67,
+      "recency_similarity": 67,
+      "latest_writer+matrix": 67,
+      "typed+matrix": 58
+    },
+    "report": {
+      "adaptive": 24,
+      "recency": 24,
+      "matrix2": 23,
+      "latest_writer": 2,
+      "typed": 2,
+      "structured_similarity": 2,
+      "recency_similarity": 24,
+      "latest_writer+matrix": 3,
+      "typed+matrix": 0
+    }
+  },
+  "available": {
+    "linked / signal": 0,
+    "linked / eligible": 90,
+    "report / signal": 116,
+    "report / eligible": 87
+  },
+  "routes": {
+    "linked / typed": 120,
+    "report / recent": 116
+  },
+  "positive_routes": {
+    "linked / typed": 90,
+    "report / recent": 87
+  },
+  "route_hits": {
+    "linked / typed": {
+      "adaptive": 58,
+      "recency": 26,
+      "matrix2": 26,
+      "latest_writer": 67,
+      "typed": 58,
+      "structured_similarity": 67,
+      "recency_similarity": 67,
+      "latest_writer+matrix": 67,
+      "typed+matrix": 58
+    },
+    "report / recent": {
+      "adaptive": 24,
+      "recency": 24,
+      "matrix2": 23,
+      "latest_writer": 2,
+      "typed": 2,
+      "structured_similarity": 2,
+      "recency_similarity": 24,
+      "latest_writer+matrix": 3,
+      "typed+matrix": 0
+    }
+  },
+  "adaptive_delta_ci_pp": {
+    "recency": [
+      30.0,
+      50.0
+    ],
+    "matrix2": [
+      22.22,
+      46.67
+    ],
+    "latest_writer": [
+      -18.89,
+      7.78
+    ],
+    "typed": [
+      0.0,
+      8.89
+    ],
+    "structured_similarity": [
+      -17.78,
+      7.78
+    ],
+    "recency_similarity": [
+      -17.78,
+      7.78
+    ],
+    "latest_writer+matrix": [
+      -18.89,
+      7.78
+    ],
+    "typed+matrix": [
+      0.0,
+      10.0
+    ]
+  },
+  "paired_adaptive_only_vs_other_only": {
+    "recency": [
+      37,
+      1
+    ],
+    "matrix2": [
+      35,
+      4
+    ],
+    "latest_writer": [
+      11,
+      16
+    ],
+    "typed": [
+      3,
+      0
+    ],
+    "structured_similarity": [
+      11,
+      16
+    ],
+    "recency_similarity": [
+      11,
+      16
+    ],
+    "latest_writer+matrix": [
+      11,
+      16
+    ],
+    "typed+matrix": [
+      4,
+      0
+    ]
+  },
+  "dev_selected_fixed": "latest_writer"
+}
