@@ -43,6 +43,7 @@ def redact(z):
   if len(audits)==2:break
  return ev,audits,idx
 def packets(name):
+ OUT.mkdir(parents=True, exist_ok=True)
  want=split(name); assert len(want)==(40 if name=="development" else 120)
  f=pq.ParquetFile(ROOT/"swarm-replay/recorded-inputs.parquet")
  final=OUT/f"{name}-packets.jsonl"; tmp=final.with_suffix(".partial")
